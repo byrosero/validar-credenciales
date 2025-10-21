@@ -1,4 +1,4 @@
-from Controller import UserController
+from ..Controller import UserController
 from View import LoginView
 
 
@@ -13,8 +13,8 @@ def main():
     print(result)
 
 if __name__ == "__main__":
-    main()  #por consola
-    #LoginView()   #ventana grafica
+    #main()  #por consola
+    LoginView()   #ventana grafica
 
 
   
