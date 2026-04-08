@@ -1,4 +1,4 @@
-from ..Controller import UserController
+from Controller import UserController
 from View import LoginView
 
 
